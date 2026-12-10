@@ -1,1 +1,6 @@
-1.5
+1.6
+- Outline: the app warns when your outline blends into the numbers on crits
+- Outline thickness needs a font: with the game's own digits it says to pick one
+- Italic now works on every font, also with Bold
+- Picture sliders switch the preview to a crit so you see the change
+- Controls that do nothing are greyed out
