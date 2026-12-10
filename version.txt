@@ -1,3 +1,4 @@
-1.8
-- New secret preset at the bottom of the list: click its eye to see it
-- Check for updates link at the top right
+1.9
+- 'Every crit style' is now the default, so your picture also shows if you own a crit-effect mount (dragon, phoenix...)
+- Warns when TERA runs from a different folder than the one the app changes, and offers to switch
+- Secret preset at the bottom of the list: click its eye to see it
