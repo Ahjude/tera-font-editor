@@ -1,4 +1,5 @@
-1.9
-- 'Every crit style' is now the default, so your picture also shows if you own a crit-effect mount (dragon, phoenix...)
-- Warns when TERA runs from a different folder than the one the app changes, and offers to switch
-- Secret preset at the bottom of the list: click its eye to see it
+2.0
+- Past installs: every font you install is kept. Put any of them back in the game with one click
+- Share my style / Open a style: send your whole look to a friend as one small file
+- Import a launcher font mod (.gpk): its crit and heal picture become your starting point
+- Drop a style file or a font mod on the window to open it
