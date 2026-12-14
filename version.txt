@@ -1,2 +1,2 @@
-2.1
-- 20 new presets: Fire dragon, Golden crown, Pumpkin, Sleeping fox, Red panda and cats on clouds (Cloud nap, Cloud cuddle, Cloud stretch, Moon cat, Cloud kitten)
+2.2
+- New tab in the presets panel: the 20 new pictures (Fire dragon, Golden crown, Pumpkin, Sleeping fox, Red panda, cats on clouds) wait there until the next update
