@@ -1,5 +1,2 @@
-2.0
-- Past installs: every font you install is kept. Put any of them back in the game with one click
-- Share my style / Open a style: send your whole look to a friend as one small file
-- Import a launcher font mod (.gpk): its crit and heal picture become your starting point
-- Drop a style file or a font mod on the window to open it
+2.1
+- 20 new presets: Fire dragon, Golden crown, Pumpkin, Sleeping fox, Red panda and cats on clouds (Cloud nap, Cloud cuddle, Cloud stretch, Moon cat, Cloud kitten)
